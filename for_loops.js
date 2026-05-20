@@ -8,3 +8,4 @@ while (times > 0) {
     console.log("I will not cheat on the exam!");
     times--;
 }
+
